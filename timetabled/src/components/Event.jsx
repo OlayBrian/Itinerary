@@ -1,12 +1,12 @@
 const Event = (props) => {
     return (
 
-        <td className = "Event">
+        <td className={'Event ' + props.color}>
             <h5>
-                Test Event Name
+                {props.event}   
             </h5>
         </td>
-
+        
     )
 
 }
