@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
+import Calendar from './components/Calendar'
+
 import './App.css';
 
 const App = () => {
@@ -9,7 +11,7 @@ const App = () => {
     <div className="App">
         <h1>Itenerary for 7 Days in Chicago 🏙️ </h1>
       <h2>Welcome to Chicago, Brian!  Check out this calender to get to know the city and see all the sights during your stay.</h2>
-      
+      <Calendar />
     </div>
   )
 }
