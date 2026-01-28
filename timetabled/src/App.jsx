@@ -9,8 +9,9 @@ const App = () => {
 
   return (
     <div className="App">
-        <h1>Itenerary for 7 Days in Chicago 🏙️ </h1>
+      <h1>Itenerary for 7 Days in Chicago 🏙️ </h1>
       <h2>Welcome to Chicago, Brian!  Check out this calender to get to know the city and see all the sights during your stay.</h2>
+      <h3> This project was made by Brian Ribeiro, Z23638146</h3>
       <Calendar />
     </div>
   )
