@@ -21,12 +21,12 @@ const Calendar = () => {
                 <tbody>
                     <tr>
                         <td className="time">8 am</td>
-                        <Event event = 'Starbucks ☕️' color = 'green' location = '656 Michigan Ave'/>
+                        <Event event = 'Starbucks ☕️' color = 'green' location = 'Time Square'/>
                          <td></td>
                          <td></td>
                          <td></td>
                          <td></td>
-                         <Event event = 'Yolk 🍳' color = 'green' location = '355 E Ohio St'/>
+                         <Event event = 'Breakfast 🍳' color = 'green' location = 'Central Park'/>
                          <td></td>
                     </tr>
                     <tr>
@@ -34,15 +34,15 @@ const Calendar = () => {
                          <td></td>
                          <td></td>
                          <td></td>
-                         <Event event = 'Subway 🚊' color = 'pink' location = 'Grand Station' />
+                         <Event event = 'Subway 🚊' color = 'pink' location = 'Grand Central' />
                          <td></td>
                          <td></td>
-                         <Event event = 'The Bean 🫘' color = 'blue' location = 'Millennium Park' />
+                         <Event event = 'Statue of liberty 🗽' color = 'blue' location = 'Liberty Park' />
                     </tr>
                     <tr>
                         <td className="time">10 am</td>
                          <td></td>
-                         <Event event = 'River Cruise 🚢' color = 'blue' location = 'Chicago River' />
+                         <Event event = 'River Boat Ride🚢' color = 'blue' location = 'Hudson River' />
                          <td></td>
                          <td></td>
                          <td></td>
@@ -54,7 +54,7 @@ const Calendar = () => {
                          <td></td>
                          <td></td>
                          <td></td>
-                         <Event event = 'Deepdish 🍕' color = 'green' location = "Giodano's" />
+                         <Event event = 'Pizza 🍕' color = 'green' location = "Mario's" />
                          <td></td>
                          <td></td>
                          <td></td>
@@ -66,7 +66,7 @@ const Calendar = () => {
                          <td></td>
                          <td></td>
                          <td></td>
-                        <Event event = "Subway 🚊" color = 'pink' location = 'Washington Station'/>
+                        <Event event = "Subway 🚊" color = 'pink' location = 'Crossing Station'/>
                          <td></td>
                     </tr>
                     <tr>
@@ -83,15 +83,15 @@ const Calendar = () => {
                         <td className="time">2 pm</td>
                          <td></td>
                          <td></td>
-                         <Event event = "Art Institute 🖼️" color = 'blue' location = '111 S Michigan Ave'/>
+                         <Event event = "Art Institute 🖼️" color = 'blue' location = '111 S Chelsea Ave'/>
                          <td></td>
-                         <Event event = "Girl & the goat" color = 'green' location = '809 W Randolph St'/>
+                         <Event event = "Goat petting" color = 'green' location = '809 Farm St'/>
                          <td></td>
                          <td></td>
                     </tr>
                     <tr>
                         <td className="time">3 pm</td>
-                         <Event event = "Cubs game ⚾️" color = 'blue' location = 'Wrigley Field' />
+                         <Event event = "Yankee's game ⚾️" color = 'blue' location = 'Yankee Stadium' />
                          <td></td>
                          <td></td>
                          <td></td>
@@ -103,7 +103,7 @@ const Calendar = () => {
                         <td className="time">4 pm</td>
                          <td></td>
                          <td></td>
-                         <Event event = 'Fancy dinner 🎩' color = 'green' location = 'Maple & Ash'/>
+                         <Event event = 'Fancy dinner 🎩' color = 'green' location = "Lucali's"/>
                          <td></td>
                          <td></td>
                          <td></td>
