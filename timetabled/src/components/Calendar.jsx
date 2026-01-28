@@ -37,12 +37,12 @@ const Calendar = () => {
                          <Event event = 'Subway 🚊' color = 'pink' location = 'Grand Central' />
                          <td></td>
                          <td></td>
-                         <Event event = 'Statue of liberty 🗽' color = 'blue' location = 'Liberty Park' />
+                         <Event event = 'Lady Liberty 🗽' color = 'blue' location = 'Liberty Park' />
                     </tr>
                     <tr>
                         <td className="time">10 am</td>
                          <td></td>
-                         <Event event = 'River Boat Ride🚢' color = 'blue' location = 'Hudson River' />
+                         <Event event = ' Boat Ride 🚢' color = 'blue' location = 'Hudson River' />
                          <td></td>
                          <td></td>
                          <td></td>
